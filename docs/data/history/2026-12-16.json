@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T22:56:14Z",
+  "generated_at": "2026-12-16T14:14:21Z",
   "is_fallback": false,
   "items": [
     {
@@ -74,32 +74,32 @@
       "language": "en"
     },
     {
-      "id": "feed-85e70775369b",
-      "category": "history",
-      "label": "History",
-      "title": "How Indian Textiles Changed the World",
-      "summary": "The European craze for cotton fueled a commercial boom with far-reaching economic and political consequences.",
-      "url": "https://daily.jstor.org/how-indian-textiles-changed-the-world",
-      "source": "JSTOR Daily",
-      "image": "https://daily.jstor.org/wp-content/uploads/2023/06/plant_of_the_month_indigo_alt_1050x700.jpg",
-      "image_alt": "How Indian Textiles Changed the World",
-      "published": "2026-12-15",
+      "id": "feed-5052e74ba335",
+      "category": "science",
+      "label": "Science",
+      "title": "האם היו מים על נוגה? האטמוספרה הגיהינומית שלו עשויה לשמר את העדויות",
+      "summary": "ניסוי בן 60 יום בתא של נאס\"א שמדמה את פני נוגה הראה שמינרלים שנוצרו בעבר במגע עם מים עשויים להשאיר אחריהם \"טביעות אצבע\" עמידות. משימות חלל עתידיות יוכלו לחפש אותן ולגלות אם לכוכב הלכת היה פעם עבר רטוב.",
+      "url": "https://www.hayadan.org.il/venus-atmosphere-minerals-ancient-water-geer",
+      "source": "הידען",
+      "image": "https://www.hayadan.org.il/images/content3/2026/12/venus-surface-magellan-simulated-view-800x800.jpg",
+      "image_alt": "האם היו מים על נוגה? האטמוספרה הגיהינומית שלו עשויה לשמר את העדויות",
+      "published": "2026-12-16",
       "reading_minutes": null,
-      "language": "en"
+      "language": "he"
     },
     {
-      "id": "feed-3820a810c914",
-      "category": "history",
-      "label": "History",
-      "title": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
-      "summary": "The 3,558-square-foot house known as \"Fountainhead\" was acquired by the Mississippi Museum of Art in 2025. Located on a slope in Jackson's Fondren neighborhood, it is the last remaining Wright-designed house in the state",
-      "url": "https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058",
-      "source": "Smithsonian Magazine",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/3ED2raNHeyXG5ufmTlAmdejIwVA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg",
-      "image_alt": "A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi. Now, a Major Restoration Aims to Open It the Public for the First Time",
-      "published": "2026-12-15",
+      "id": "feed-bbee7f1eb372",
+      "category": "science",
+      "label": "Science",
+      "title": "נאס\"א שלחה לתחנת החלל חממה שנקראת על שם אתר עתיק בכינרת",
+      "summary": "מערכת Ohalo III, שתבדוק איך לגדל ירקות טריים לאסטרונאוטים במשימות ארוכות, נקראת על שם אוהלו 2 – מחנה ציידים-לקטים בן 23,000 שנה על חוף הכינרת, שבו נמצאו הסימנים הקדומים ביותר הידועים לניסיונות גידול של דגנים",
+      "url": "https://www.hayadan.org.il/nasa-ohalo-iii-space-crops-sea-of-galilee",
+      "source": "הידען",
+      "image": "https://www.hayadan.org.il/images/content3/2026/12/nasa-ohalo-iii-space-crops-chamber-800x450.jpg",
+      "image_alt": "נאס\"א שלחה לתחנת החלל חממה שנקראת על שם אתר עתיק בכינרת",
+      "published": "2026-12-16",
       "reading_minutes": null,
-      "language": "en"
+      "language": "he"
     }
   ]
 }
